@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a33"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="218" rx="16" fill="url(#g)" stroke="#30363d"/>
+<polyline points="-20,55 50,165 120,55 190,165 260,55 330,165 400,55 470,165 540,55 610,165 680,55 750,165 820,55 890,165 960,55" fill="none" stroke="#1f2a44" stroke-width="3"/>
+<circle cx="-20" cy="55" r="6" fill="#58a6ff" opacity="0.85"/>
+<circle cx="50" cy="165" r="6" fill="#3fb950" opacity="0.85"/>
+<circle cx="120" cy="55" r="6" fill="#f0883e" opacity="0.85"/>
+<circle cx="190" cy="165" r="6" fill="#58a6ff" opacity="0.85"/>
+<circle cx="260" cy="55" r="6" fill="#3fb950" opacity="0.85"/>
+<circle cx="330" cy="165" r="6" fill="#f0883e" opacity="0.85"/>
+<circle cx="400" cy="55" r="6" fill="#58a6ff" opacity="0.85"/>
+<circle cx="470" cy="165" r="6" fill="#3fb950" opacity="0.85"/>
+<circle cx="540" cy="55" r="6" fill="#f0883e" opacity="0.85"/>
+<circle cx="610" cy="165" r="6" fill="#58a6ff" opacity="0.85"/>
+<circle cx="680" cy="55" r="6" fill="#3fb950" opacity="0.85"/>
+<circle cx="750" cy="165" r="6" fill="#f0883e" opacity="0.85"/>
+<circle cx="820" cy="55" r="6" fill="#58a6ff" opacity="0.85"/>
+<circle cx="890" cy="165" r="6" fill="#3fb950" opacity="0.85"/>
+<circle cx="960" cy="55" r="6" fill="#f0883e" opacity="0.85"/>
+<text x="480.0" y="105" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="44" font-weight="bold">Rail Fence Cipher</text>
+<text x="480.0" y="145" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">a zigzag transposition cipher &#8226; encode &amp; decode &#8226; Python</text>
+</svg>

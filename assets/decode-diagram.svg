@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 410" font-size="16">
+<rect x="1" y="1" width="1008" height="408" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="30" y="49" text-anchor="start" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">ENCODED</text>
+<text x="110" y="50" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">W</text>
+<text x="145" y="50" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">E</text>
+<text x="180" y="50" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">C</text>
+<text x="215" y="50" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">R</text>
+<text x="250" y="50" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">L</text>
+<text x="285" y="50" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">T</text>
+<text x="320" y="50" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">E</text>
+<text x="355" y="50" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">E</text>
+<text x="390" y="50" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">R</text>
+<text x="425" y="50" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">D</text>
+<text x="460" y="50" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">S</text>
+<text x="495" y="50" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">O</text>
+<text x="530" y="50" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">E</text>
+<text x="565" y="50" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">E</text>
+<text x="600" y="50" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">F</text>
+<text x="635" y="50" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">E</text>
+<text x="670" y="50" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">A</text>
+<text x="705" y="50" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">O</text>
+<text x="740" y="50" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">C</text>
+<text x="775" y="50" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">A</text>
+<text x="810" y="50" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">I</text>
+<text x="845" y="50" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">V</text>
+<text x="880" y="50" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">D</text>
+<text x="915" y="50" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">E</text>
+<text x="950" y="50" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="bold">N</text>
+<line x1="97" y1="64" x2="333" y2="64" stroke="#58a6ff" stroke-width="3" stroke-linecap="round"/>
+<text x="215.0" y="86" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">Rail 1 (7)</text>
+<line x1="342" y1="64" x2="753" y2="64" stroke="#3fb950" stroke-width="3" stroke-linecap="round"/>
+<text x="547.5" y="86" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">Rail 2 (12)</text>
+<line x1="762" y1="64" x2="963" y2="64" stroke="#f0883e" stroke-width="3" stroke-linecap="round"/>
+<text x="862.5" y="86" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">Rail 3 (6)</text>
+<line x1="505" y1="102" x2="505" y2="122" stroke="#8b949e" stroke-width="2"/>
+<path d="M499,122 L511,122 L505,132 z" fill="#8b949e"/>
+<polyline points="110,175 145,235 180,295 215,235 250,175 285,235 320,295 355,235 390,175 425,235 460,295 495,235 530,175 565,235 600,295 635,235 670,175 705,235 740,295 775,235 810,175 845,235 880,295 915,235 950,175" fill="none" stroke="#30363d" stroke-width="2"/>
+<circle cx="110" cy="175" r="15" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+<text x="110" y="180" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">W</text>
+<circle cx="145" cy="235" r="15" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="145" y="240" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">E</text>
+<circle cx="180" cy="295" r="15" fill="#0d1117" stroke="#f0883e" stroke-width="2"/>
+<text x="180" y="300" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">A</text>
+<circle cx="215" cy="235" r="15" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="215" y="240" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">R</text>
+<circle cx="250" cy="175" r="15" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+<text x="250" y="180" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">E</text>
+<circle cx="285" cy="235" r="15" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="285" y="240" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">D</text>
+<circle cx="320" cy="295" r="15" fill="#0d1117" stroke="#f0883e" stroke-width="2"/>
+<text x="320" y="300" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">I</text>
+<circle cx="355" cy="235" r="15" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="355" y="240" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">S</text>
+<circle cx="390" cy="175" r="15" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+<text x="390" y="180" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">C</text>
+<circle cx="425" cy="235" r="15" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="425" y="240" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">O</text>
+<circle cx="460" cy="295" r="15" fill="#0d1117" stroke="#f0883e" stroke-width="2"/>
+<text x="460" y="300" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">V</text>
+<circle cx="495" cy="235" r="15" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="495" y="240" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">E</text>
+<circle cx="530" cy="175" r="15" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+<text x="530" y="180" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">R</text>
+<circle cx="565" cy="235" r="15" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="565" y="240" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">E</text>
+<circle cx="600" cy="295" r="15" fill="#0d1117" stroke="#f0883e" stroke-width="2"/>
+<text x="600" y="300" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">D</text>
+<circle cx="635" cy="235" r="15" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="635" y="240" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">F</text>
+<circle cx="670" cy="175" r="15" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+<text x="670" y="180" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">L</text>
+<circle cx="705" cy="235" r="15" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="705" y="240" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">E</text>
+<circle cx="740" cy="295" r="15" fill="#0d1117" stroke="#f0883e" stroke-width="2"/>
+<text x="740" y="300" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">E</text>
+<circle cx="775" cy="235" r="15" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="775" y="240" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">A</text>
+<circle cx="810" cy="175" r="15" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+<text x="810" y="180" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">T</text>
+<circle cx="845" cy="235" r="15" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="845" y="240" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">O</text>
+<circle cx="880" cy="295" r="15" fill="#0d1117" stroke="#f0883e" stroke-width="2"/>
+<text x="880" y="300" text-anchor="middle" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">N</text>
+<circle cx="915" cy="235" r="15" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<text x="915" y="240" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">C</text>
+<circle cx="950" cy="175" r="15" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+<text x="950" y="180" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="bold">E</text>
+<text x="30" y="179" text-anchor="start" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">Rail 1</text>
+<text x="30" y="239" text-anchor="start" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">Rail 2</text>
+<text x="30" y="299" text-anchor="start" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">Rail 3</text>
+<text x="30" y="369" text-anchor="start" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2">DECODED</text>
+<text x="110" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">W</text>
+<text x="145" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">E</text>
+<text x="180" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">A</text>
+<text x="215" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">R</text>
+<text x="250" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">E</text>
+<text x="285" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">D</text>
+<text x="320" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">I</text>
+<text x="355" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">S</text>
+<text x="390" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">C</text>
+<text x="425" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">O</text>
+<text x="460" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">V</text>
+<text x="495" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">E</text>
+<text x="530" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">R</text>
+<text x="565" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">E</text>
+<text x="600" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">D</text>
+<text x="635" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">F</text>
+<text x="670" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">L</text>
+<text x="705" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">E</text>
+<text x="740" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">E</text>
+<text x="775" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">A</text>
+<text x="810" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">T</text>
+<text x="845" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">O</text>
+<text x="880" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">N</text>
+<text x="915" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">C</text>
+<text x="950" y="370" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="normal">E</text>
+</svg>
